@@ -1,0 +1,6 @@
+order_id,customer_name,product,quantity,price,total_amount
+101,Rahul,Laptop,2,50000,100000.0
+102,Amit,Mobile,3,15000,45000.0
+103,John,Tablet,1,20000,20000.0
+104,Sara,Laptop,1,50000,50000.0
+105,David,Mobile,2,15000,30000.0
