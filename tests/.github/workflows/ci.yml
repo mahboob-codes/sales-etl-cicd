@@ -1,27 +1,27 @@
-name : Sales ETL CI pipeline
+name: Sales ETL CI Pipeline
 
 on:
- push:
-   branches:
-    -main
+  push:
+    branches:
+      - main
 
-   pull_request:
+  pull_request:
     branches:
       - main
 
 jobs:
- run-etl:
-  name:Execute Sales ETL
-  runs-on: ubuntu-latest
+  run-etl:
+    name: Execute Sales ETL
+    runs-on: ubuntu-latest
 
-  steps:
-    -name : checkout repository
-     uses: actions/checkout@v6
-    
-    -name: setup python
-     uses: actions/setup-pyhthon@v6
-     with:
-      python-version: '3.12'
-    
-    -name: run sales ETL
-    run: python src/etl.py
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Run Sales ETL
+        run: python src/etl.py
